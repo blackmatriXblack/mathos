@@ -1,0 +1,167 @@
+#ifndef MATH_FUNCTIONS_H
+#define MATH_FUNCTIONS_H
+
+double math_sin(double x);
+double math_cos(double x);
+double math_tan(double x);
+double math_asin(double x);
+double math_acos(double x);
+double math_atan(double x);
+double math_atan2(double y, double x);
+double math_sinh(double x);
+double math_cosh(double x);
+double math_tanh(double x);
+double math_asinh(double x);
+double math_acosh(double x);
+double math_atanh(double x);
+double math_ln(double x);
+double math_log(double x);
+double math_log2(double x);
+double math_log10(double x);
+double math_exp(double x);
+double math_pow(double base, double exp);
+double math_sqrt(double x);
+double math_cbrt(double x);
+double math_abs(double x);
+double math_floor(double x);
+double math_ceil(double x);
+double math_round(double x);
+double math_sign(double x);
+double math_fact(double x);
+double math_gcd(double a, double b);
+double math_lcm(double a, double b);
+double math_hypot(double a, double b);
+double math_mod(double a, double b);
+double math_rad(double deg);
+double math_deg(double rad);
+double math_nCr(double n, double r);
+double math_nPr(double n, double r);
+double math_is_prime(double n);
+double math_phi(double n);
+double math_sigma(double n);
+double math_delta(double n);
+double math_gamma_func(double x);
+double math_erf_func(double x);
+double math_zeta(double x);
+double math_fib(double n);
+double math_sinc(double x);
+double math_versin(double x);
+double math_coversin(double x);
+double math_vercos(double x);
+double math_covercos(double x);
+double math_exsec(double x);
+double math_arcversin(double x);
+double math_logbase(double base, double x);
+double math_sec(double x);
+double math_csc(double x);
+double math_cot(double x);
+double math_asec(double x);
+double math_acsc(double x);
+double math_acot(double x);
+double math_sech(double x);
+double math_csch(double x);
+double math_coth(double x);
+double math_j0(double x);
+double math_j1(double x);
+double math_y0(double x);
+double math_y1(double x);
+double math_lambertw(double x);
+double math_sinc_pi(double x);
+
+double math_min_arr(double* arr, int n);
+double math_max_arr(double* arr, int n);
+double math_mean_arr(double* arr, int n);
+double math_median_arr(double* arr, int n);
+double math_mode_arr(double* arr, int n);
+double math_var_arr(double* arr, int n);
+double math_stddev_arr(double* arr, int n);
+double math_range_arr(double* arr, int n);
+double math_sum_arr(double* arr, int n);
+double math_prod_arr(double* arr, int n);
+
+double math_next_prime(double n);
+double math_prev_prime(double n);
+double math_twin_prime(double n);
+double math_divisor_count(double n);
+double math_divisor_sum(double n);
+double math_digit_sum(double n);
+double math_is_palindrome(double n);
+double math_moebius(double n);
+double math_omega(double n);
+double math_big_omega(double n);
+double math_radical(double n);
+double math_is_perfect(double n);
+double math_is_abundant(double n);
+double math_is_deficient(double n);
+double math_carmichael(double n);
+double math_is_semiprime(double n);
+double math_is_squarefree(double n);
+
+double math_geometric_mean_arr(double* arr, int n);
+double math_harmonic_mean_arr(double* arr, int n);
+double math_quadratic_mean_arr(double* arr, int n);
+double math_skewness_arr(double* arr, int n);
+double math_kurtosis_arr(double* arr, int n);
+
+double math_sawtooth(double x);
+double math_square_wave(double x);
+double math_triangle_wave(double x);
+
+double math_dist2(double x1, double y1, double x2, double y2);
+double math_dist3(double x1, double y1, double z1, double x2, double y2, double z2);
+double math_heron(double a, double b, double c);
+double math_circle_area(double r);
+double math_circle_circ(double r);
+double math_sphere_vol(double r);
+double math_sphere_sa(double r);
+
+double math_f_to_c(double f);
+double math_c_to_f(double c);
+double math_km_to_mi(double km);
+double math_mi_to_km(double mi);
+double math_kg_to_lb(double kg);
+double math_lb_to_kg(double lb);
+double math_m_to_ft(double m);
+double math_ft_to_m(double ft);
+double math_l_to_gal(double l);
+double math_gal_to_l(double gal);
+double math_in_to_cm(double in);
+double math_cm_to_in(double cm);
+
+double math_erfc(double x);
+double math_beta_func(double a, double b);
+double math_logistic(double x);
+double math_softplus(double x);
+double math_swish(double x);
+double math_gudermann(double x);
+double math_inv_erf(double x);
+
+double math_dot3(double ax, double ay, double az, double bx, double by, double bz);
+double math_norm(double x, double y, double z);
+double math_norm2(double x, double y);
+void math_cross_print(double ax, double ay, double az, double bx, double by, double bz);
+void math_normalize_print(double x, double y, double z);
+double math_random(double max);
+double math_rand_range(double min, double max);
+void math_srand(double seed);
+
+double math_solve_quad(double a, double b, double c);
+double math_solve_cubic(double a, double b, double c, double d);
+
+double math_bernoulli(double n);
+double math_ln_gamma(double x);
+double math_bessel_jn(int n, double x);
+double math_elliptic_k(double k);
+double math_agm(double a, double b);
+double math_continued_frac(double* arr, int n);
+double math_einstein(double x);
+double math_fresnel_s(double x);
+double math_fresnel_c(double x);
+double math_dirichlet_eta(double x);
+double math_riemann_xi(double x);
+double math_polygamma(int n, double x);
+double math_digamma(double x);
+double math_trigamma(double x);
+double math_zeta_deriv(double x);
+
+#endif
